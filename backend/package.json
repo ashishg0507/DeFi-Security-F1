@@ -1,0 +1,19 @@
+{
+  "name": "defi-security-backend",
+  "version": "1.0.0",
+  "description": "Mempool monitoring service for attack detection",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node index.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "ethers": "^6.9.0",
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "ws": "^8.16.0"
+  }
+}
+

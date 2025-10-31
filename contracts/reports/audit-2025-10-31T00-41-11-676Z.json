@@ -1,0 +1,38 @@
+{
+  "summary": {
+    "score": 50,
+    "grade": "D",
+    "critical": 1,
+    "high": 2,
+    "medium": 2
+  },
+  "findings": {
+    "critical": 1,
+    "high": 2,
+    "medium": 2,
+    "details": [
+      {
+        "severity": "critical",
+        "id": "UNRESTRICTED_OWNER_CHANGE"
+      },
+      {
+        "severity": "high",
+        "id": "MISSING_REENTRANCY_GUARD"
+      },
+      {
+        "severity": "high",
+        "id": "DANGEROUS_ADMIN_CALL"
+      },
+      {
+        "severity": "medium",
+        "id": "MISSING_SLIPPAGE_CHECK"
+      },
+      {
+        "severity": "medium",
+        "id": "UNSAFE_ERC20_TRANSFERS"
+      }
+    ]
+  },
+  "target": "C:\\Users\\ashis\\Desktop\\GDG\\contracts\\contracts\\VulnerableSwap.sol",
+  "generatedAt": "2025-10-31T00:41:11.685Z"
+}

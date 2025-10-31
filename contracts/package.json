@@ -1,0 +1,23 @@
+{
+  "name": "defi-contracts",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Secure DeFi smart contracts",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "deploy": "hardhat run scripts/deploy.js",
+    "audit:run": "node scripts/audit_express.js",
+    "audit:check": "node scripts/audit_check.js",
+    "audit": "npm run audit:run && npm run audit:check"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^4.9.5",
+    "dotenv": "^16.3.1"
+  }
+}

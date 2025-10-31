@@ -1,0 +1,18 @@
+{
+  "name": "defi-security-f1-dashboard",
+  "version": "1.0.0",
+  "description": "Full-Cycle Security & Mitigation for DeFi with Formula-1 themed dashboard",
+  "scripts": {
+    "dev": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "install-frontend": "cd frontend && npm install",
+    "install-contracts": "cd contracts && npm install",
+    "compile": "cd contracts && npx hardhat compile",
+    "test": "cd contracts && npx hardhat test",
+    "node": "cd contracts && npx hardhat node"
+  },
+  "keywords": ["defi", "security", "web3", "formula1", "mev", "flashbots"],
+  "author": "",
+  "license": "MIT"
+}
+
